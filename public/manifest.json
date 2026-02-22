@@ -1,0 +1,20 @@
+{
+  "short_name": "Sổ Điểm",
+  "name": "Sổ Điểm Tin Học",
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#f97316",
+  "background_color": "#FFF9F5",
+  "icons": [
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Flat_tick_icon.svg/192px-Flat_tick_icon.svg.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Flat_tick_icon.svg/512px-Flat_tick_icon.svg.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ]
+}
